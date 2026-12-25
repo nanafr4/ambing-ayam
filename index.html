@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ambing Ayam 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bgMusic" loop preload="auto">
+        <source src="lagu.mp3" type="audio/mpeg">
+    </audio>
+
+    <main class="container">
+
+        <!-- OPENING -->
+        <section class="opening" id="opening">
+
+            <p class="small-text">A LITTLE FOLDER OF AMBING AYAM</p>
+
+            <h1>Ambing Ayam</h1>
+
+            <p class="subtitle">a folder full of picture</p>
+
+            <div class="folder-area" id="folderBtn">
+                <div class="folder">
+
+                    <div class="folder-tab"></div>
+                    <div class="folder-back"></div>
+
+                    <div class="folder-paper">
+                        <span>♡</span>
+                    </div>
+
+                    <div class="folder-front"></div>
+
+                </div>
+            </div>
+
+            <p class="instruction">click the folder to open</p>
+
+        </section>
+
+
+        <!-- GALLERY -->
+        <section class="gallery hidden" id="gallery">
+
+            <div class="gallery-header">
+
+                <div>
+                    <p class="small-text">OUR PICTURE</p>
+                    <h2>Little Moments</h2>
+                    <p class="subtitle">ambing ayam 2026</p>
+                </div>
+
+                <button id="backBtn">← Back</button>
+
+            </div>
+
+            <div class="photo-grid" id="photoGrid"></div>
+
+            <p class="footer">
+                COPYRIGHT NANA 2026
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- PHOTO PREVIEW -->
+    <div class="lightbox hidden" id="lightbox">
+
+        <button id="closePhoto">×</button>
+
+        <button class="photo-nav prev" id="prevPhoto">‹</button>
+
+        <img id="largePhoto" src="" alt="Selected memory">
+
+        <button class="photo-nav next" id="nextPhoto">›</button>
+
+        <p id="photoCounter"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
